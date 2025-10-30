@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "Unfoldd",
+    "slug": "unfoldd",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0F172A"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.unfoldd.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Unfoldd needs access to your camera to capture photos and videos",
+        "NSMicrophoneUsageDescription": "Unfoldd needs access to your microphone to record videos and make calls",
+        "NSPhotoLibraryUsageDescription": "Unfoldd needs access to your photo library to share images"
+      }
+    },
+    "android": {
+      "package": "com.unfoldd.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.INTERNET"
+      ]
+    },
+    "web": {
+      "backgroundColor": "#000000"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Unfold to access your camera",
+          "microphonePermission": "Allow Unfold to access your microphone",
+          "recordAudioAndroid": true
+        }
+      ],
+      "expo-image-picker",
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow Unfoldd to access your photos to save reels and posts",
+          "savePhotosPermission": "Allow Unfoldd to save media to your device",
+          "isAccessMediaLocationEnabled": true,
+          "isAudioEnabled": false
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id-here"
+      }
+    }
+  }
+}

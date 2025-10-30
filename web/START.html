@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unfold Web - Setup Instructions</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(180deg, #000000 0%, #1a0033 100%);
+      color: #ffffff;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 48px;
+      background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 16px;
+    }
+    .subtitle {
+      font-size: 20px;
+      color: #a0a0a0;
+      margin-bottom: 40px;
+    }
+    .card {
+      background: #1A1A1A;
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 24px;
+      border: 1px solid #2A2A2A;
+    }
+    h2 {
+      font-size: 24px;
+      margin-bottom: 16px;
+      color: #8B5CF6;
+    }
+    .code {
+      background: #0A0A0A;
+      padding: 16px;
+      border-radius: 8px;
+      font-family: 'Courier New', monospace;
+      margin: 16px 0;
+      border: 1px solid #2A2A2A;
+    }
+    .code code {
+      color: #EC4899;
+    }
+    .step {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+      align-items: start;
+    }
+    .step-number {
+      background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+      color: white;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+    .step-content {
+      flex: 1;
+    }
+    a {
+      color: #8B5CF6;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .button {
+      display: inline-block;
+      background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+      color: white;
+      padding: 16px 32px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      margin-top: 20px;
+      transition: transform 0.2s;
+    }
+    .button:hover {
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    li {
+      padding: 8px 0;
+      padding-left: 24px;
+      position: relative;
+    }
+    li:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #10B981;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🌐 Unfold Web App</h1>
+    <p class="subtitle">Complete web version of your React Native social media app</p>
+
+    <div class="card">
+      <h2>🚀 Quick Start (3 Steps)</h2>
+      
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <strong>Open Terminal/PowerShell</strong>
+          <div class="code">
+            <code>cd "c:\Users\dell\Desktop\unfold 3\web"</code>
+          </div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <strong>Start Local Server</strong>
+          <div class="code">
+            <code>python -m http.server 8000</code>
+          </div>
+          <p style="margin-top: 8px; color: #a0a0a0; font-size: 14px;">
+            Or use: <code style="color: #EC4899;">npx http-server -p 8000</code>
+          </p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <strong>Open in Browser</strong>
+          <div class="code">
+            <code>http://localhost:8000</code>
+          </div>
+          <a href="http://localhost:8000" class="button" target="_blank">
+            Open App Now →
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>✨ What's Included</h2>
+      <ul>
+        <li><strong>Login/Signup</strong> - Full authentication with Supabase</li>
+        <li><strong>Home Feed</strong> - Posts, likes, comments, stories</li>
+        <li><strong>Profile Screen</strong> - View profile with stats</li>
+        <li><strong>Bottom Navigation</strong> - Same as mobile app</li>
+        <li><strong>Dark Theme</strong> - Consistent design system</li>
+        <li><strong>Responsive</strong> - Works on desktop & mobile browsers</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>📁 Project Structure</h2>
+      <div class="code">
+web/
+├── index.html              # Main entry point
+├── src/
+│   ├── styles/             # All CSS files
+│   ├── services/           # Supabase API
+│   ├── utils/              # Auth, Router, Toast
+│   ├── components/         # PostCard, StoryCard
+│   ├── screens/            # All screen files
+│   └── app.js              # App initialization
+├── README.md               # Full documentation
+└── QUICKSTART.md           # Quick guide
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>🎯 Next Steps</h2>
+      <ul>
+        <li>Test login/signup functionality</li>
+        <li>View home feed with posts</li>
+        <li>Check profile screen</li>
+        <li>Test navigation between screens</li>
+        <li>Open browser DevTools (F12) to debug</li>
+      </ul>
+      <p style="margin-top: 20px; padding: 16px; background: #0A0A0A; border-radius: 8px; border-left: 4px solid #8B5CF6;">
+        <strong>💡 Tip:</strong> Press F12 to open DevTools and see console logs!
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>📚 Documentation</h2>
+      <p style="margin-bottom: 16px; color: #a0a0a0;">
+        Check these files for detailed information:
+      </p>
+      <ul>
+        <li><a href="README.md">README.md</a> - Complete documentation</li>
+        <li><a href="QUICKSTART.md">QUICKSTART.md</a> - Quick start guide</li>
+        <li><a href="../README.md">Main Project README</a> - React Native app docs</li>
+      </ul>
+    </div>
+
+    <div class="card" style="text-align: center; background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);">
+      <h2 style="color: white;">Ready to Go! 🎉</h2>
+      <p style="color: rgba(255,255,255,0.9); margin: 16px 0;">
+        Your web app is configured and ready to run.<br>
+        Follow the 3 steps above to get started!
+      </p>
+      <a href="http://localhost:8000" class="button" style="background: white; color: #8B5CF6;" target="_blank">
+        Launch App →
+      </a>
+    </div>
+  </div>
+</body>
+</html>

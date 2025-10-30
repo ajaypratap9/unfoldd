@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unfold - Social Media App</title>
+  <link rel="stylesheet" href="src/styles/theme.css">
+  <link rel="stylesheet" href="src/styles/global.css">
+  <link rel="stylesheet" href="src/styles/components.css">
+  <link rel="stylesheet" href="src/styles/screens.css">
+  
+  <!-- Supabase JS -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <!-- App Container -->
+  <div id="app">
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+      <div class="loading-spinner"></div>
+      <p>Loading...</p>
+    </div>
+
+    <!-- Auth Screens -->
+    <div id="auth-container" class="auth-container" style="display: none;">
+      <!-- Login/Signup Screen -->
+      <div id="login-screen"></div>
+      
+      <!-- OTP Verification Screen -->
+      <div id="otp-screen" style="display: none;"></div>
+    </div>
+
+    <!-- Main App -->
+    <div id="main-app" style="display: none;">
+      <!-- Navigation Bar (Bottom) -->
+      <nav class="bottom-nav">
+        <button class="nav-item active" data-screen="home">
+          <i class="fas fa-home"></i>
+          <span>Home</span>
+        </button>
+        <button class="nav-item" data-screen="explore">
+          <i class="fas fa-search"></i>
+          <span>Explore</span>
+        </button>
+        <button class="nav-item" data-screen="reels">
+          <i class="fas fa-film"></i>
+          <span>Reels</span>
+        </button>
+        <button class="nav-item" data-screen="messages">
+          <i class="fas fa-comment"></i>
+          <span>Messages</span>
+        </button>
+        <button class="nav-item" data-screen="profile">
+          <i class="fas fa-user"></i>
+          <span>Profile</span>
+        </button>
+      </nav>
+
+      <!-- Content Container -->
+      <div class="content-container">
+        <!-- Home Screen -->
+        <div id="home-screen" class="screen active"></div>
+        
+        <!-- Explore Screen -->
+        <div id="explore-screen" class="screen"></div>
+        
+        <!-- Reels Screen -->
+        <div id="reels-screen" class="screen"></div>
+        
+        <!-- Messages Screen -->
+        <div id="messages-screen" class="screen"></div>
+        
+        <!-- Profile Screen -->
+        <div id="profile-screen" class="screen"></div>
+      </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Modals -->
+    <div id="modal-container"></div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="src/services/supabase.js"></script>
+  <script src="src/utils/auth.js"></script>
+  <script src="src/utils/toast.js"></script>
+  <script src="src/components/PostCard.js"></script>
+  <script src="src/components/StoryCard.js"></script>
+  <script src="src/screens/LoginScreen.js"></script>
+  <script src="src/screens/OTPScreen.js"></script>
+  <script src="src/screens/HomeScreen.js"></script>
+  <script src="src/screens/ExploreScreen.js"></script>
+  <script src="src/screens/ReelsScreen.js"></script>
+  <script src="src/screens/MessagesScreen.js"></script>
+  <script src="src/screens/ProfileScreen.js"></script>
+  <script src="src/utils/router.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
