@@ -406,8 +406,6 @@ Built with:
 
 ---
 
-**Made with ❤️ by GitHub Copilot Pro**
-
 ---
 
 ## 🔗 Quick Links
